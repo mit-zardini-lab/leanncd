@@ -70,6 +70,8 @@ import para.algebra.validate_taped_symmetric
 import para.algebra.GlueCoherence
 import para.processing.validate_unet
 import advanced_axis_dynamics.SparseLift
+import advanced_axis_dynamics.GuardedAxis
+import advanced_axis_dynamics.validate_guarded_axis
 import graphs.processing.IndexTransfer
 import graphs.processing.PartialGraphCuts
 import para.algebra.PhaseGlue
@@ -109,5 +111,3 @@ import para.algebra.GBDropGraph
 import para.algebra.EndogenousLinear
 import para.algebra.UnifiedBroadcast
 import para.algebra.validate_unified_broadcast
-import advanced_axis_dynamics.GuardedAxis
-import advanced_axis_dynamics.validate_guarded_axis

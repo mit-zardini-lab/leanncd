@@ -54,9 +54,10 @@ The file has five parts.
 
 The convention of `advanced_axis_dynamics/AssociativeUnit.lean` is kept: a fold over an axis
 whose every position is dead returns the operation's own unit, `0` for a sum and `-∞` for a
-maximum, not `𝕌`. `AssocPrimitive.foldAdjoined_maskBy_eq_unit_iff` states the other reading,
-in which the folded array is itself guarded, and `AssocPrimitive.fill_foldAdjoined` relates
-the two.
+maximum, not `𝕌`. The folded array is therefore dense, and `AffineGuard.afterFold` marks
+where it holds that trivial value (`AffineGuard.fold_mask_of_afterFold_dead`).
+`AssocPrimitive.foldAdjoined_maskBy_eq_unit_iff` states the other reading, in which the
+folded array is itself guarded, and `AssocPrimitive.fill_foldAdjoined` relates the two.
 -/
 
 namespace LeanNCD
@@ -104,7 +105,9 @@ theorem pointwise_maskBy (p : Fin n → Prop) [DecidablePred p] (f : α → β) 
   by_cases h : p j <;> simp [h]
 
 /-- A binary elementwise map gives the unit when either operand is the unit, so the result
-of two guarded arrays is guarded by the intersection of their guards. -/
+of two guarded arrays is guarded by the intersection of their guards. The intersection of
+two affine guards is in general not an affine guard, so this law is stated for predicates
+and an axis that two different forms would guard carries no single `AffineGuard`. -/
 theorem pointwise₂_maskBy (p q : Fin n → Prop) [DecidablePred p] [DecidablePred q]
     (f : α → β → γ) (x : Fin n → α) (y : Fin n → β) :
     (fun j => WithUnit.pointwise₂ f (maskBy p x j) (maskBy q y j)) =
@@ -480,9 +483,14 @@ def intervalUpper (G : AffineGuard g) (n : ℕ) (i : Fin g → ℤ) : ℤ :=
   min ((n : ℤ) - 1) ((G.formUpper i).getD ((n : ℤ) - 1))
 
 /-- For a stride of `1` or `-1`, a position of an axis of `n` positions is live exactly when
-it lies in the interval `[intervalLower, intervalUpper]`. This is the interval the diagram
-library writes under a formula for a guarded index, before it leaves out a bound the other
-one implies. -/
+it lies in the interval `[intervalLower, intervalUpper]`. The interval is exactly the set of
+live positions the diagram library computes from the form. The text the diagram library
+writes under a formula can differ from it in two ways. It leaves out a bound the other one
+implies, which changes nothing. It also leaves out the extent whenever its test for the
+form reaching the extent fails, and that test is a sufficient condition on symbolic sizes,
+not an exact one: for the axis pinned at `3`, live at `3` alone, the written interval runs
+from `3` to the last position. `live_iff_dropExtent` covers only the case where leaving the
+extent out is justified. -/
 theorem live_iff_mem_interval (G : AffineGuard g) (h : G.stride = 1 ∨ G.stride = -1) (n : ℕ)
     (i : Fin g → ℤ) (j : Fin n) :
     G.Live i j ↔ G.intervalLower i ≤ (j : ℤ) ∧ (j : ℤ) ≤ G.intervalUpper n i := by
@@ -562,7 +570,9 @@ theorem pullback_reversal_live (G : AffineGuard g) (n : ℕ) (i : Fin g → ℤ)
 
 /-- The guard a fold over the axis leaves on the last guide. The position of the folded
 axis most favourable to the form is substituted: the first where the stride is negative and
-the last otherwise. -/
+the last otherwise. A fold returns the operation's own unit on an axis with no live
+position, so the folded array is dense. The guard marks where the fold read at least one
+value: where it is dead, the fold is that unit (`fold_mask_of_afterFold_dead`). -/
 def afterFold (G : AffineGuard (g + 1)) (n : ℕ) : AffineGuard g where
   guideStrides := Fin.init G.guideStrides
   stride := G.guideStrides (Fin.last g)
@@ -575,10 +585,28 @@ theorem afterFold_eval (G : AffineGuard (g + 1)) (n : ℕ) (i : Fin (g + 1) → 
   simp only [AffineForm.eval, AffineForm.guideSum, afterFold, Fin.sum_univ_castSucc, Fin.init]
   ring
 
+/-- Where the guard a fold leaves is live, some position of the folded axis is live. This
+direction holds with or without an extent, so `afterFold` never reports a value where the
+fold read none. -/
+theorem exists_live_of_afterFold (G : AffineGuard (g + 1)) {n : ℕ} (hn : 0 < n)
+    (i : Fin (g + 1) → ℤ) (h : (G.afterFold n).Live (Fin.init i) (i (Fin.last g))) :
+    ∃ j : Fin n, G.Live i j := by
+  unfold Live at h
+  rw [afterFold_eval] at h
+  have hext : (G.afterFold n).extent = G.extent := rfl
+  rw [hext] at h
+  by_cases hs : G.stride < 0
+  · simp only [hs, ite_true] at h
+    exact ⟨⟨0, hn⟩, by simpa [Live] using h⟩
+  · simp only [hs, ite_false] at h
+    refine ⟨⟨n - 1, by omega⟩, ?_⟩
+    have : ((n - 1 : ℕ) : ℤ) = (n : ℤ) - 1 := by omega
+    simpa [Live, this] using h
+
 /-- For a guard with no extent, some position of the folded axis is live exactly when the
-guard the fold leaves is live. With `AssocPrimitive.foldAdjoined_maskBy_eq_unit_iff`, the
-fold that returns the unit on an empty axis is guarded by `afterFold`. The statement fails
-for a guard with an extent, as `validate_guarded_axis.lean` shows by an example. -/
+guard the fold leaves is live. With an extent only `exists_live_of_afterFold` holds: a
+position may be live where the form at the most favourable position has passed the extent,
+as `validate_guarded_axis.lean` shows by an example. -/
 theorem exists_live_iff_afterFold (G : AffineGuard (g + 1)) (he : G.extent = none) {n : ℕ}
     (hn : 0 < n) (i : Fin (g + 1) → ℤ) :
     (∃ j : Fin n, G.Live i j) ↔ (G.afterFold n).Live (Fin.init i) (i (Fin.last g)) := by
@@ -598,6 +626,17 @@ theorem exists_live_iff_afterFold (G : AffineGuard (g + 1)) (he : G.extent = non
     · refine ⟨⟨n - 1, by omega⟩, ?_⟩
       have : ((n - 1 : ℕ) : ℤ) = (n : ℤ) - 1 := by omega
       simpa [this] using h
+
+/-- For a guard with no extent, the fold is the operation's own unit wherever the guard the
+fold leaves is dead. Under the convention that a fold of an empty axis is that unit, this is
+what `afterFold` states about the folded array: a maximum is `-∞` and a sum is `0` at every
+position of the guides where `afterFold` is dead. -/
+theorem fold_mask_of_afterFold_dead (G : AffineGuard (g + 1)) (he : G.extent = none) {n : ℕ}
+    (hn : 0 < n) (A : AssocPrimitive α) (i : Fin (g + 1) → ℤ) (x : Fin n → α)
+    (hd : ¬ (G.afterFold n).Live (Fin.init i) (i (Fin.last g))) :
+    A.fold (List.ofFn (G.mask i x)) = A.unit :=
+  A.fold_maskBy_of_all_dead _ x fun j hj =>
+    hd ((G.exists_live_iff_afterFold he hn i).1 ⟨j, hj⟩)
 
 /-! ## The standard guards -/
 
@@ -762,8 +801,11 @@ def expBot (e : α → K) : WithBot α → K
 def maskedScores (p : Fin n → Prop) [DecidablePred p] (s : Fin n → α) : Fin n → WithBot α :=
   fun j => if p j then (s j : WithBot α) else ⊥
 
-/-- The softmax a kernel computes: `-∞` at the dead positions, the exponential, and a
-division by the sum over the dense axis. -/
+/-- The softmax a kernel computes on a row with a live position: `-∞` at the dead positions,
+the exponential, and a division by the sum over the dense axis. On a row with no live
+position the denominator is `0` (`maskedDenominator_of_all_dead`). Division by zero is `0`
+in a division ring, so this definition gives `0` there, where a floating-point kernel gives
+`NaN`. -/
 def maskedSoftmax (e : α → K) (p : Fin n → Prop) [DecidablePred p] (s : Fin n → α) :
     Fin n → K :=
   fun j => expBot e (maskedScores p s j) / ∑ k, expBot e (maskedScores p s k)
@@ -800,9 +842,24 @@ theorem guardedSoftmax_eq_maskBy (e : α → K) (p : Fin n → Prop) [DecidableP
   funext j
   by_cases h : p j <;> simp [guardedSoftmax, h, hd]
 
+/-- On a row with no live position the denominator of the masked softmax is `0`. -/
+theorem maskedDenominator_of_all_dead (e : α → K) (p : Fin n → Prop) [DecidablePred p]
+    (s : Fin n → α) (h : ∀ j, ¬ p j) : ∑ k, expBot e (maskedScores p s k) = 0 := by
+  simp [maskedScores, h, expBot]
+
+/-- On a row with no live position the masked softmax of this file is `0` at every position,
+by the convention `0 / 0 = 0`. A floating-point kernel gives `NaN` on such a row, so the
+agreement of `softmax_mask_eq_guarded` says nothing about a kernel there. -/
+theorem maskedSoftmax_of_all_dead (e : α → K) (p : Fin n → Prop) [DecidablePred p]
+    (s : Fin n → α) (h : ∀ j, ¬ p j) (j : Fin n) : maskedSoftmax e p s j = 0 := by
+  simp [maskedSoftmax, maskedScores, h, expBot]
+
 /-- Masking with `-∞` before a softmax agrees with the guarded softmax. At a live position
-the two hold the same value. At a dead position the kernel holds `0` and the guarded form
-holds the unit, which a later sum reads as `0`. -/
+the two hold the same value. At a dead position the masked form holds `0` and the guarded
+form holds the unit, which a later sum reads as `0`. On a row with no live position both
+sides are `0` only because division by zero is `0` in a division ring
+(`maskedSoftmax_of_all_dead`), so the statement matches a kernel on the rows that have a
+live position. -/
 theorem softmax_mask_eq_guarded (e : α → K) (p : Fin n → Prop) [DecidablePred p]
     (s : Fin n → α) (j : Fin n) :
     WithUnit.fill 0 (guardedSoftmax e p s j) = maskedSoftmax e p s j := by
@@ -823,7 +880,8 @@ theorem softmax_of_dead (e : α → K) (p : Fin n → Prop) [DecidablePred p]
   simp [guardedSoftmax, maskedSoftmax, h, maskedScores, expBot]
 
 /-- The causal softmax over real scores: the additive mask `-∞` above the diagonal agrees
-with the guarded form, row by row. -/
+with the guarded form, row by row. Every row `q` of a causal mask has the live position `0`,
+so the case of a zero denominator does not arise for a row inside the axis. -/
 theorem causal_softmax_real {m : ℕ} (s : Fin m → Fin n → ℝ) (q : Fin m) (j : Fin n) :
     WithUnit.fill 0
         (guardedSoftmax Real.exp (fun j : Fin n => AffineGuard.causal.Live (fun _ => (q : ℤ)) j)

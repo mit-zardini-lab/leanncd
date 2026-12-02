@@ -83,7 +83,7 @@ example : (liveList (window 8) 3 5).map (fun j => 5 - (j : ℤ)) = [5, 4, 3] := 
 example : (List.range 4).map (fun q => liveList (windowForward 3) 3 q) =
     [[2], [1, 2], [0, 1, 2], [0, 1, 2]] := by decide
 
-/-- A window of 1024 slots, a size the local attention of Gemma-style models uses, over a
+/-- A window of 1024 slots, taken as an example of a realistic window size, over a
 sequence of any length: the live slots of query `q` are `[0, min(q, 1023)]`. -/
 example (x : ℕ) (q : ℤ) (hq : q < x) (j : Fin 1024) :
     (window x).Live (fun _ => q) j ↔ (j : ℤ) ≤ min q 1023 :=
@@ -175,9 +175,14 @@ example (x P : ℤ) : (∃ u : Fin 2, offsets.Live ![x, P] u) ↔ blocks.Live ![
   rw [h1] at h
   exact h
 
-/-- The form a fold leaves is wrong for a guard with an extent. The axis `0 ≤ i + j < 3` of
-five positions has a live position at `i = 0`, and the form at the most favourable position,
-`0 ≤ i + 4 < 3`, is dead there. -/
+/-- Where the blocks are dead, a sum over the offsets is `0`. -/
+example (x : Fin 2 → ℤ) :
+    (AssocPrimitive.sum ℤ).fold (List.ofFn (offsets.mask ![3, 2] x)) = 0 :=
+  offsets.fold_mask_of_afterFold_dead rfl (by decide) _ ![3, 2] x (by decide)
+
+/-- With an extent the form a fold leaves is live only where some position is, and the
+converse fails. The axis `0 ≤ i + j < 3` of five positions has a live position at `i = 0`,
+and the form at the most favourable position, `0 ≤ i + 4 < 3`, is dead there. -/
 def bounded : AffineGuard 1 := ⟨⟨fun _ => 1, 1, 0⟩, some 3⟩
 
 example : (∃ j : Fin 5, bounded.Live ![0] j) ∧ ¬ (bounded.afterFold 5).Live Fin.elim0 0 := by
@@ -204,9 +209,15 @@ example (j : Fin 4) :
       maskedSoftmax twoPow (fun j : Fin 4 => causal.Live (fun _ => 1) j) row j :=
   softmax_mask_eq_guarded _ _ _ j
 
+/-- A row with no live position: the denominator is `0`, and the masked softmax is `0` by
+the convention `0 / 0 = 0`. -/
+example (j : Fin 4) :
+    maskedSoftmax twoPow (fun j : Fin 4 => (compressed 2).Live (fun _ => 0) j) row j = 0 :=
+  maskedSoftmax_of_all_dead _ _ _ (by decide) j
+
 /-! ## The guarded axis as an object -/
 
-instance : AxisSize Axis := ⟨fun a => a.localSize fun _ => 0⟩
+local instance : AxisSize Axis := ⟨fun a => a.localSize fun _ => 0⟩
 
 def queries : Axis := Axis.ofSize 1 8
 def slots : Axis := Axis.ofSize 2 3
