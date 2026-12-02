@@ -41,7 +41,7 @@ the diagram library has no counterpart. `para/processing/backprop.py` builds the
 pass and joins them by a tape without passing through optics.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory Opposite
 
@@ -416,4 +416,4 @@ lemma glue_base {X W Y Z : C} (f : X ⟶ Y) (g : Z ⟶ W) :
 
 end MultidirectionalCategory
 
-end MaM
+end LeanNCD

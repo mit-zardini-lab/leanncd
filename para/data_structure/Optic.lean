@@ -33,7 +33,7 @@ the diagram library's counterpart is `para/processing/backprop.py:Taped`, whose 
 residual to a tape and whose reverse row grabs it.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory BraidedCategory
 
@@ -413,4 +413,4 @@ end Cartesian
 
 
 
-end MaM
+end LeanNCD

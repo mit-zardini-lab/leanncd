@@ -25,7 +25,7 @@ from this move (the project notes, Copying and Saving in the Taped Category.md`)
   for `HTC.glue`, which is strong monoidal by `HTC.glue_monoidal`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -96,4 +96,4 @@ theorem TransferMoveCongruence.glueCongruent (i : I) (l : List I) (hnd : (i :: l
 
 end HTC
 
-end MaM
+end LeanNCD

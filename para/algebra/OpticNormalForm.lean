@@ -61,7 +61,7 @@ the diagram library has no counterpart. `para/processing/backprop.py` writes eac
 form directly, with its residual dropped to a tape.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory Opposite
 
@@ -276,7 +276,7 @@ def normalRep : ∀ {A B : MultidirectionalCategory C}, Expression A B →
   | _, _, .tensor f g => (normalRep f).tensor (normalRep g)
 
 /-- The lens of a composite of optic representatives is the composite of their lenses. -/
-lemma _root_.MaM.Optic.Rep.toLens_comp {A B D : Optic C} (F : Optic.Rep A B)
+lemma _root_.LeanNCD.Optic.Rep.toLens_comp {A B D : Optic C} (F : Optic.Rep A B)
     (G : Optic.Rep B D) : (F.comp G).toLens = F.toLens ≫ G.toLens := by
   have e₁ : Lens.toOptic.map F.toLens = F.toHom :=
     Optic.toOptic_toLens (A := (⟨A.fwd, A.rev⟩ : Lens C)) (B := ⟨B.fwd, B.rev⟩) F.toHom
@@ -288,7 +288,7 @@ lemma _root_.MaM.Optic.Rep.toLens_comp {A B D : Optic C} (F : Optic.Rep A B)
   exact h
 
 /-- The lens of a product of optic representatives is the product of their lenses. -/
-lemma _root_.MaM.Optic.Rep.toLens_tensor {A B A' B' : Optic C} (F : Optic.Rep A B)
+lemma _root_.LeanNCD.Optic.Rep.toLens_tensor {A B A' B' : Optic C} (F : Optic.Rep A B)
     (G : Optic.Rep A' B') : (F.tensor G).toLens = F.toLens ⊗ₘ G.toLens := by
   ext <;> simp [Optic.Rep.tensor, Optic.Rep.toLens, tensorμ_fst, tensorμ_snd] <;>
     repeat' (first | (ext <;> simp) | (simp only [← Category.assoc]; congr 1))
@@ -604,4 +604,4 @@ theorem glue_comp_ne_comp_glue :
 
 end Types
 
-end MaM
+end LeanNCD

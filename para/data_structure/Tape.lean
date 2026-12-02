@@ -20,7 +20,7 @@ that sends each slot to the slot of the same name.
 
 universe v u
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -137,4 +137,4 @@ end Reindexing
 
 end Tape
 
-end MaM
+end LeanNCD

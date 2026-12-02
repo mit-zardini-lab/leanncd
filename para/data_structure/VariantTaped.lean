@@ -58,7 +58,7 @@ the diagram library's counterpart is `para/data_structure/MultiCategory.py`, who
 `Contravariant`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant
 
@@ -719,4 +719,4 @@ theorem trainingStep_schedulable (C : Type u) [Category.{v} C] [MonoidalCategory
 
 end ThreePhase
 
-end MaM
+end LeanNCD

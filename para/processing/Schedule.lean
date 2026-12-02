@@ -61,7 +61,7 @@ sequence of steps has a schedule.
 the paper is the condition on phases.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CovariantOrContravariant Relation
 
@@ -422,4 +422,4 @@ theorem ordered_iff_phasesShareDirection (S : MultidirectionalData I C D) :
 
 end MultidirectionalData
 
-end MaM
+end LeanNCD

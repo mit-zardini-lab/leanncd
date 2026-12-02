@@ -20,7 +20,7 @@ the diagram library has no lens class, and `para/processing/backprop.py` takes t
 backward passes as the product of their morphisms.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory
 
@@ -193,4 +193,4 @@ instance monoidalCategory : MonoidalCategory (Lens C) :=
 
 end Lens
 
-end MaM
+end LeanNCD

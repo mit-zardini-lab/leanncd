@@ -13,7 +13,7 @@ reindexing, and the mixed-radix numbering of the elements of a product of two ax
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateFinReindexing
 
@@ -83,4 +83,4 @@ example : Fintype.card degree.El = 3 := by
 
 end ValidateFinReindexing
 
-end MaM
+end LeanNCD

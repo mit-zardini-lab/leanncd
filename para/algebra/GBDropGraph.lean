@@ -23,7 +23,7 @@ drop maps to the unit "but doesn't eliminate prior morphisms": the composite of 
 and a drop determines the base morphism.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -214,4 +214,4 @@ theorem base_comp_drop_injective {P' P : Type u} (α : UID) {g g' : P' ⟶ P}
 
 end GB
 
-end MaM
+end LeanNCD

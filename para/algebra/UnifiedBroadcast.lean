@@ -51,7 +51,7 @@ the failure of the collapse for a seed is stated as the direction of `liftState_
 from the equation to determinism.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory ComonObj
 
@@ -565,4 +565,4 @@ theorem R_copyLift (X : C) : ∀ n, R (copyLift X n) = snd X _ ≫ sumN X n
 
 end Backprop
 
-end MaM
+end LeanNCD

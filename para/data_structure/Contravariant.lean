@@ -25,7 +25,7 @@ category. A product of contravariant expressions keeps its order in the diagram 
 structure of Mathlib on `Cᵒᵖ` does the same, `op X ⊗ op Y = op (X ⊗ Y)`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite
 
@@ -120,4 +120,4 @@ theorem toBase_tensorUnit [Category.{v} C] [MonoidalCategory C] (d : CovariantOr
 
 end Directed
 
-end MaM
+end LeanNCD

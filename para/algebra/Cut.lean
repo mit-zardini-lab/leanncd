@@ -32,7 +32,7 @@ reindexing gives the glue. A reindexing keeps the name and the object of every s
 `Tape.Reindexing.slots_perm`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -371,7 +371,7 @@ abbrev OneWayTaped := FreeTapedCategory (fun _ : Fin 2 => C) (oneWayLink C)
 variable (C) in
 /-- The glue of `OneWayTaped C`, with the chains in the order `0`, `1`. -/
 def OneWayTaped.glue : OneWayTaped C ⥤ C :=
-  MaM.glue (C := fun _ => C) (fun _ => 𝟭 C) 0 [1] (by decide) (by decide)
+  LeanNCD.glue (C := fun _ => C) (fun _ => 𝟭 C) 0 [1] (by decide) (by decide)
     (fun _ _ _ _ h => eqToIso h.2.2)
 
 /-- The transfer of `OneWayTaped C` of the slot `α`, carrying `P` from the chain `0` to
@@ -450,4 +450,4 @@ def CutsTieConjecture : Prop :=
 
 end Tie
 
-end MaM
+end LeanNCD

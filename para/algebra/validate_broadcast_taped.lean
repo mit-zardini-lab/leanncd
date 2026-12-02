@@ -15,7 +15,7 @@ sampled on the seeds chain and transferred to the main chain, and the determinis
 functions `linear` and `dropout` on the main chain.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -131,4 +131,4 @@ example {W W' : Det} (update : W ⟶ W') :
 
 end LinearDropout
 
-end MaM
+end LeanNCD

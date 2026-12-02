@@ -37,7 +37,7 @@ of the lift therefore acts as the rearrangement `permuteTensor (revConj σ)` of
 The naturality of each component is the equivariance of lifting.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -515,4 +515,4 @@ theorem injectiveReindexing (C : Type u) [Category.{v} C] [SemiCartesianMonoidal
     [SymmetricCategory C] : InjectiveReindexingConjecture C :=
   injectiveReindexing_of_strong C (injectiveReindexingStrong C)
 
-end MaM
+end LeanNCD

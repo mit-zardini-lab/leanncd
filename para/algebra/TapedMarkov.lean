@@ -51,7 +51,7 @@ the transfer with $n - 1$ grabs", which is sound for the glue by
 `multiGrab_one_discard_glueCongruent` and `multiGrab_cons_discard_glueCongruent`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory ComonObj
 
@@ -304,4 +304,4 @@ end Semantics
 
 end FreeTapedCategory
 
-end MaM
+end LeanNCD

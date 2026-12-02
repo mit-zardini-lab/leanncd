@@ -15,7 +15,7 @@ the diagram library's `validate_*.py` files.
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory CovariantOrContravariant
   MultidirectionalCategory
@@ -67,4 +67,4 @@ example [ReverseDerivative C] (α : UID) {X Y Z : C} (f : X ⟶ Y) (g : Y ⟶ Z)
         toOptic.map (reverseDerivativeExpression α g) :=
   (backpropTaped α).map_comp f g
 
-end MaM
+end LeanNCD

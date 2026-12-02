@@ -47,7 +47,7 @@ the diagram library's counterpart is `para/data_structure/MultiCategory.py`, who
 nothing about the transfers.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant
 
@@ -484,4 +484,4 @@ def tensorObjIso (X W Y Z : C) : obj X W ⊗ obj Y Z ≅ obj (X ⊗ Y) (W ⊗ Z)
 
 end MultidirectionalCategory
 
-end MaM
+end LeanNCD

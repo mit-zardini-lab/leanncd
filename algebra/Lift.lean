@@ -24,7 +24,7 @@ In a braided category the functor is monoidal, which is the statement that a bro
 distributes over the monoidal product: $[f \otimes g; a] \cong [f; a] \otimes [g; a]$.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -146,4 +146,4 @@ instance liftOverAxesMonoidal : (sizes : List Nat) → (liftOverAxes (C := C) si
     letI := liftOverAxesMonoidal sizes
     inferInstanceAs (liftOverAxes sizes ⋙ liftFunctor C n).Monoidal
 
-end MaM
+end LeanNCD

@@ -11,7 +11,7 @@ The heterogeneous taped category over two chains of `Width`, with identity funct
 and does not commute with the chainwise braiding in the free construction.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -70,4 +70,4 @@ example {M : Type} [Category.{0} M] [MonoidalCategory M] [MarkovCategory M]
 
 #guard (Level.parameters :: [Level.seeds, Level.main]).length = 3
 
-end MaM
+end LeanNCD

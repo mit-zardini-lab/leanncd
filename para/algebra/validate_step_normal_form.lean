@@ -13,7 +13,7 @@ reads a small expression as a sequence of steps, lists its transfers with their 
 and checks that the transfers have a schedule.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory FreeDirectedTapedCategory Opposite
 
@@ -73,4 +73,4 @@ example {X Y : MultidirectionalCategory C} (f : X ⟶ Y) :
     ((Expression.transfer (twoChainTau (Type) ⟨0⟩ PUnit)).tensor
       (Expression.transfer (twoChainTau (Type) ⟨1⟩ PUnit)))))).map (·.step) == [1, 2]
 
-end MaM
+end LeanNCD

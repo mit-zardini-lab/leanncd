@@ -44,7 +44,7 @@ raises. The domain of `loop` holds nothing on `f`, so the drop from `f` must com
 grab onto `f`. The transfers then come in the order whose requirements form a cycle.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CovariantOrContravariant Relation
 
@@ -532,4 +532,4 @@ theorem forall_hom_schedulable_iff {I : Type w} [Preorder I] [DecidableEq I]
     obtain ⟨ss, hss, -, hsch⟩ := MultidirectionalTaped.exists_schedulable_steps _ hS g
     exact ⟨ss, hss, hsch⟩
 
-end MaM
+end LeanNCD

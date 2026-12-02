@@ -21,9 +21,9 @@ universal unit, the selection and the consumers are models chosen after the diag
 
 set_option linter.hashCommand false
 
-namespace MaM.ValidateSparseAxis
+namespace LeanNCD.ValidateSparseAxis
 
-open MaM CategoryTheory MonoidalCategory
+open LeanNCD CategoryTheory MonoidalCategory
 
 def scores : Fin 4 → ℕ := ![3, 7, 1, 5]
 
@@ -241,4 +241,4 @@ example : ¬ PartialGraphOrderGuarantee String ℕ :=
 
 example : PartialGraphsAreCutsConjecture String ℕ := PartialCuts.partialGraphsAreCuts
 
-end MaM.ValidateSparseAxis
+end LeanNCD.ValidateSparseAxis

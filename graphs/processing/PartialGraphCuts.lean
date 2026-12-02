@@ -34,7 +34,7 @@ graph is read as the bag of steps of its chain. `PartialGraphsAreCutsInOrder` st
 conjecture, the version in which each cut is recovered in its listed order.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace PartialCuts
 
@@ -755,4 +755,4 @@ def PartialGraphsAreCutsInOrder (M Chain : Type*) [DecidableEq Chain] : Prop :=
 
 end PartialCuts
 
-end MaM
+end LeanNCD

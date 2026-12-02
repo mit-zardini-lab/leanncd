@@ -2,7 +2,7 @@ import Mathlib.CategoryTheory.CopyDiscardCategory.Cartesian
 import Mathlib.CategoryTheory.Monoidal.Types.Basic
 import para.algebra.GrabDropNotMarkov
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory ComonObj
 
@@ -45,4 +45,4 @@ example : GB.dropGraph (GB.base.map (TypeCat.ofHom not : (Bool : Type) ⟶ Bool)
     GB.drop ⟨0⟩ (Bool : Type)) = {p | p.2.2 = {(⟨0⟩, ⟨Bool, !p.1⟩)}} :=
   GB.dropGraph_base_comp_drop _ _
 
-end MaM
+end LeanNCD

@@ -26,7 +26,7 @@ projections, and RD.4 (pairings and the terminal map). RD.6 and RD.7, which cons
 second derivative, are not formalized, as `lean/the project notes records.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory
 
@@ -98,4 +98,4 @@ class ReverseDerivativeCategory extends ReverseDerivative C, LeftAdditive C wher
     R (lift f g) = X ◁ fst Y Z ≫ R f + X ◁ snd Y Z ≫ R g
   R_toUnit (X : C) : R (toUnit X) = 0
 
-end MaM
+end LeanNCD

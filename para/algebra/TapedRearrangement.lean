@@ -57,7 +57,7 @@ structure hold. This file joins `para/algebra/TapedSymmetric.lean`,
    (`twoChain_copy_forward`) and as a merge on the reverse chain (`twoChain_copy_reverse`).
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -922,4 +922,4 @@ theorem twoChain_copy_reverse (Rrev : ChainRearrangement .functions .contravaria
 
 end TwoChainExample
 
-end MaM
+end LeanNCD

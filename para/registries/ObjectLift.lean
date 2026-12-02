@@ -24,7 +24,7 @@ category, the $n$-fold diagonal, which the paper calls the copy that the duplica
 become.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -110,13 +110,13 @@ equation for $n = 2$ is the definition of a deterministic morphism, so the copy 
 in the deterministic morphisms alone. The parameters are held in
 $\mathbf{BS}^{\mathrm{det}}$ for this reason. -/
 theorem copyLift_natural {P Q : Det} (f : P ⟶ Q) :
-    ∀ n, f ≫ copyLift Q n = copyLift P n ≫ MaM.lift n f
+    ∀ n, f ≫ copyLift Q n = copyLift P n ≫ LeanNCD.lift n f
   | 0 => by
       change f ≫ toUnit Q = toUnit P ≫ 𝟙 _
       simp
   | n + 1 => by
       change f ≫ CartesianMonoidalCategory.lift (copyLift Q n) (𝟙 Q) =
-        CartesianMonoidalCategory.lift (copyLift P n) (𝟙 P) ≫ (MaM.lift n f ⊗ₘ f)
+        CartesianMonoidalCategory.lift (copyLift P n) (𝟙 P) ≫ (LeanNCD.lift n f ⊗ₘ f)
       rw [comp_lift, lift_map, copyLift_natural f n]
       simp
 
@@ -127,4 +127,4 @@ theorem copyLift_one (P : Det) : copyLift P 1 = (λ_ P).inv := by
 
 end Copy
 
-end MaM
+end LeanNCD

@@ -13,7 +13,7 @@ contravariant phase, a 2-comb over `Type` evaluated on numbers, and the order of
 of the three-phase category.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CovariantOrContravariant CombFrom
 
@@ -78,4 +78,4 @@ end InType
 example : phase ThreePhase.forward < phase ThreePhase.update :=
   ThreePhase.phase_forward_lt_reverse.trans ThreePhase.phase_reverse_lt_update
 
-end MaM
+end LeanNCD

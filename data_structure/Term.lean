@@ -10,7 +10,7 @@ primitive values and references to UIDs. the diagram library's counterpart is `d
 `data_transfer/TermJson.lean` reads and writes it as JSON.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- A number held in a term, as the integer `mantissa` times $10^{-\mathrm{exponent}}$.
 
@@ -92,4 +92,4 @@ def uidNumber? (fields : List (String × Term)) : Option Nat := do
 
 end Term
 
-end MaM
+end LeanNCD

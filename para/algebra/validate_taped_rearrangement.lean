@@ -3,7 +3,7 @@ Written by Claude Opus 5.5, effort default, 2026-11-25.
 -/
 import para.algebra.TapedRearrangement
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -38,4 +38,4 @@ example {C : Type} [Category C] [CartesianMonoidalCategory C] [BraidedCategory C
         finTensorMap (fun j => f (adjSwap 2 1 j)) :=
   cartesianChainsBraidedTapedRearrangement_natural _ _ f
 
-end MaM
+end LeanNCD

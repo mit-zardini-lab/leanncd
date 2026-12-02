@@ -38,7 +38,7 @@ two functors, by `chainProductLiftIso_μ`, when in addition the braiding of the 
 symmetric and every functor of a chain preserves the braiding.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -217,4 +217,4 @@ theorem glueTwoChains_map_base {C : Fin 2 → Type u} [∀ i, Category.{v} (C i)
         (FreeTapedCategory.base.map f : (⟨X⟩ : HeterogeneousTaped F) ⟶ ⟨Y⟩) =
       (F 0).map (f 0) ⊗ₘ (F 1).map (f 1) := rfl
 
-end MaM
+end LeanNCD

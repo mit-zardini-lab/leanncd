@@ -98,7 +98,7 @@ The rows are read from the `variable` lines and signatures of the Lean files.
 monoidal quotient is strong monoidal.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -408,4 +408,4 @@ theorem free_heterogeneous_not_braided (α : UID) :
 
 end NotBraided
 
-end MaM
+end LeanNCD

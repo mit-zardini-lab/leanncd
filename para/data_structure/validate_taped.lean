@@ -15,7 +15,7 @@ Each `example` states a property of `para/data_structure/Taped.lean`,
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -69,4 +69,4 @@ noncomputable example : Category (DeterministicSubcategory Stoch.{0}) := inferIn
 
 end StandardLevels
 
-end MaM
+end LeanNCD

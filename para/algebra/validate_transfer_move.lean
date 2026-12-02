@@ -19,7 +19,7 @@ closure of the move on the two-chain category and its soundness for $\Phi$ over 
 the round trip, which glues to the identity.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory FreeTapedCategory
 
@@ -202,4 +202,4 @@ example (α β : UID) :
 
 end Closure
 
-end MaM
+end LeanNCD

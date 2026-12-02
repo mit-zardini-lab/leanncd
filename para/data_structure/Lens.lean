@@ -16,7 +16,7 @@ the diagram library has no lens class. `para/processing/backprop.py:Taped` holds
 rows of a `MultiCategory`, with the residual written to a tape.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory
 
@@ -107,4 +107,4 @@ def mk' {X W Y Z : C} (f : X ⟶ Y) (fSharp : X ⊗ Z ⟶ W) : (⟨X, W⟩ : Len
 
 end Lens
 
-end MaM
+end LeanNCD

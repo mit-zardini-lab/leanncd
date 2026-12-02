@@ -21,7 +21,7 @@ a checking script of the diagram library reads it. The typed decoders of
 and the count each decodes is printed.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace RoundTrip
 
@@ -80,9 +80,9 @@ def checkFile (path : System.FilePath) (outputDirectory : System.FilePath) :
 
 end RoundTrip
 
-end MaM
+end LeanNCD
 
-open MaM.RoundTrip in
+open LeanNCD.RoundTrip in
 def main : IO UInt32 := do
   let dataDirectory : System.FilePath := "validations" / "data"
   let outputDirectory := dataDirectory / "lean_output"

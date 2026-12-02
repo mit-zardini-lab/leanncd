@@ -56,7 +56,7 @@ Its composition law has the same proof, with the extra fact that deleting every 
 a rearrangement (`injectTensor_deleteAll`).
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -934,4 +934,4 @@ end Injective
 
 end Symmetric
 
-end MaM
+end LeanNCD

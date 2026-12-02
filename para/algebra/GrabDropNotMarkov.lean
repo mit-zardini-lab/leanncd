@@ -43,7 +43,7 @@ transfer, a drop with its grab, as one generator. Its docstring says how the two
 fit together.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory ComonObj
 
@@ -165,4 +165,4 @@ theorem base_comp_drop_ne_drop {P : Type v} (α : UID) (g : P ⟶ P) (hg : g ≠
 
 end GB
 
-end MaM
+end LeanNCD

@@ -27,7 +27,7 @@ that reading the unit as the fold's own unit computes the same fold, and
 `contraction_reads_unit_as_zero` shows that a contraction reads the unit as `0`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- A carrier with the universal unit adjoined, after the diagram library's note *The Universal Unit*.
 `none` is the unit and `some a` is a position that holds `a`. -/
@@ -162,4 +162,4 @@ theorem contraction_reads_unit_as_zero {R : Type*} [NonUnitalNonAssocSemiring R]
       rw [← ih, List.filterMap_map]
       rfl
 
-end MaM
+end LeanNCD

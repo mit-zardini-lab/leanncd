@@ -49,7 +49,7 @@ chain. `chainwiseRearrange` applies one Fin map on every chain, each chain readi
 own variance.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite
 
@@ -592,4 +592,4 @@ def chainwiseRestrict {Lc : I → FinMapLevel} (R : ∀ i, ChainRearrangement (L
 
 end Chainwise
 
-end MaM
+end LeanNCD

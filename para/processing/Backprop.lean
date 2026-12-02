@@ -26,7 +26,7 @@ forward pass with its residual dropped to a tape and the backward pass that grab
 `para/registries/derivative.py:Residual`, which declares the residual of each operator.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory
 
@@ -103,4 +103,4 @@ lemma ResidualChoice.toOptic_eq_backpropOptic [ReverseDerivative C] {X Y : C} {f
       backpropOptic.map f :=
   choice.toOptic_eq
 
-end MaM
+end LeanNCD

@@ -16,7 +16,7 @@ work the ReLU example of the paragraph "Choosing the residual" of *Models are Mo
 the paper, in the category of types.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory
 
@@ -137,4 +137,4 @@ example {A B D : Optic C} (L₀ : Optic.Rep A B) (L₁ : Optic.Rep B D) (b : D.f
 
 end UNetChecks
 
-end MaM
+end LeanNCD

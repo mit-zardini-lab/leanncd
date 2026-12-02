@@ -59,7 +59,7 @@ classes under sliding.
 the diagram library has no combs. Its counterpart of the glue is `para/algebra/tie_tapes.py`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant
   CartesianMonoidalCategory
@@ -996,4 +996,4 @@ theorem MultidirectionalCategory.phaseComb_comp_comb {A B D : MultidirectionalCa
 
 end TwoChainComb
 
-end MaM
+end LeanNCD

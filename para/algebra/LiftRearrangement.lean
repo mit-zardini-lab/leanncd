@@ -19,7 +19,7 @@ lift of a morphism is the product of the constant family of that morphism
 the taped category are therefore the same Fin maps acting in the same way.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -62,4 +62,4 @@ theorem lift_eq_finTensorMap (n : ℕ) {X Y : C} (f : X ⟶ Y) :
 
 end Lifting
 
-end MaM
+end LeanNCD

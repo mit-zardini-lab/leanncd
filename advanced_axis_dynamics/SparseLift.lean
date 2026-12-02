@@ -37,7 +37,7 @@ not a reindexing: an inactive position has no entry to read, so it needs the uni
 unit, as `Selection.scatter_gather` states.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -208,4 +208,4 @@ theorem sparse_experts_sound_type {k n : ℕ} (s : Selection n k) {W X Y : Type 
 
 end Types
 
-end MaM
+end LeanNCD

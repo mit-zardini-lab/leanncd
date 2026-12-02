@@ -22,7 +22,7 @@ into its seeds.
 
 universe v u
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -297,4 +297,4 @@ def drop (α : UID) (P : C) : of P ⟶ of (𝟙_ C) :=
 
 end GB
 
-end MaM
+end LeanNCD

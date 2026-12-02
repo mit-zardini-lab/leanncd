@@ -17,7 +17,7 @@ from the reindexings. A `Broadcasted` with no inputs has no reindexing, so its d
 given by `backupDegree`, as the diagram library's `backup_degree` gives it.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory
 
@@ -268,4 +268,4 @@ end Lemmas
 
 end Broadcasted
 
-end MaM
+end LeanNCD

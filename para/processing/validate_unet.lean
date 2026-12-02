@@ -16,7 +16,7 @@ lists the skip connections in the order they were read, so the skip connection s
 comes first.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory MultidirectionalCategory UNet
 
@@ -84,4 +84,4 @@ example (α : UID) : bottleneckExpression (C := Type) α (TypeCat.ofHom not) ≠
     bottleneckReverseExpression α (TypeCat.ofHom not) :=
   transfer_sliding_not_derivable α
 
-end MaM
+end LeanNCD

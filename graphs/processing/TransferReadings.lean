@@ -33,7 +33,7 @@ as `PartialCuts.partialGraphsAreCuts`. Since the converse discards the order wit
 a partial graph is read there as the bag of steps of its chain.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- The label of a hyperedge in a glued taped expression: a base morphism, a drop or a grab. -/
 inductive TapeLabel (M : Type*) where
@@ -383,4 +383,4 @@ def PartialGraphsAreCutsConjecture (M Chain : Type*) [DecidableEq Chain] : Prop 
     ∃ e : TapedExpr M Chain, e.WellScoped dom ∧ (∀ st ∈ e, ∀ c ∈ st.chains, c ∈ chains) ∧
       ∀ j ∈ chains, (e.cut j).Perm (cuts j)
 
-end MaM
+end LeanNCD

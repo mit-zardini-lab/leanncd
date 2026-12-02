@@ -10,7 +10,7 @@ Checks of the term JSON on small documents written by hand after the diagram lib
 documents the diagram library wrote.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateTermJson
 
@@ -78,4 +78,4 @@ def floatsAndText : String :=
 
 end ValidateTermJson
 
-end MaM
+end LeanNCD

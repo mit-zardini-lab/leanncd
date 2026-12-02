@@ -2,7 +2,7 @@ import Mathlib.CategoryTheory.CopyDiscardCategory.Cartesian
 import Mathlib.CategoryTheory.Monoidal.Types.Basic
 import para.algebra.MultiGrabGlue
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateMultiGrabGlue
 
@@ -87,4 +87,4 @@ example {I : Type} [DecidableEq I] {C : I → Type 1} [∀ i, Category.{0} (C i)
 
 end ValidateMultiGrabGlue
 
-end MaM
+end LeanNCD

@@ -30,7 +30,7 @@ it with `exists_schedulable_steps`, whose schedule it reads, for every morphism 
 multidirectional heterogeneous taped category.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open Relation
 
@@ -166,4 +166,4 @@ theorem exists_steps_transfer_order (hS : S.Ordered) {X Y : MultidirectionalTape
 
 end MultidirectionalTaped
 
-end MaM
+end LeanNCD

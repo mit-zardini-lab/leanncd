@@ -14,7 +14,7 @@ the merge and the creation of a reverse chain and their naturality.
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -67,4 +67,4 @@ example {C : Type 1} [Category.{0} C] [MonoidalCategory C]
     reverseCreate R deleteFinMap_injective A ≫ f = reverseCreate R deleteFinMap_injective B :=
   reverseCreate_natural R _ f
 
-end MaM
+end LeanNCD

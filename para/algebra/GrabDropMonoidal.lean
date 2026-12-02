@@ -19,7 +19,7 @@ $\langle P_\alpha, f, Q_\beta \rangle = (\mathrm{grab}_\alpha(P) \otimes \mathrm
 
 universe v u
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory BraidedCategory
 
@@ -471,4 +471,4 @@ end GB
 
 end Symmetric
 
-end MaM
+end LeanNCD

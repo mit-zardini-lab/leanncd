@@ -30,7 +30,7 @@ side condition `Ordered` of the paper, every morphism of the multidirectional he
 taped category is a composite of steps whose transfers have a schedule.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -378,4 +378,4 @@ theorem schedulable_stepTransfers (hS : S.Ordered) {X Y : MultidirectionalTaped 
 
 end MultidirectionalTaped
 
-end MaM
+end LeanNCD

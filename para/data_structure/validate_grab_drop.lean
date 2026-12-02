@@ -13,7 +13,7 @@ The checks of `para/data_structure/Tape.lean`, `para/data_structure/GrabDrop.lea
 
 universe v u
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -87,4 +87,4 @@ example {X Y Z W : C} (t : GBTriplet X Y) (s : GBTriplet Z W) :
 
 end Monoidal
 
-end MaM
+end LeanNCD

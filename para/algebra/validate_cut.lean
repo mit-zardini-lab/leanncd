@@ -14,7 +14,7 @@ and a main chain of a heterogeneous taped category. A base morphism is given as 
 family of morphisms, one on each chain, and its cut on the chain `j` is its component `j`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -161,4 +161,4 @@ example (α : UID) (bit₀ : C 0) (bit₁ : C 1) (Rm : C 1) (h : (F 0).obj bit�
 
 end SeededDropout
 
-end MaM
+end LeanNCD

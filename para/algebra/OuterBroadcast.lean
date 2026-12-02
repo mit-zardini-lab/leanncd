@@ -33,7 +33,7 @@ main chain from the parameters is the copy $\iota(\Delta_n)$, between the isomor
 that remove the units of the other chains.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -321,4 +321,4 @@ theorem glue_outerBroadcast_grab [ι.Monoidal] (α : UID) (P : levelChains M Det
 
 end Outer
 
-end MaM
+end LeanNCD

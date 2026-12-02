@@ -1,7 +1,7 @@
 import Mathlib.CategoryTheory.Monoidal.Types.Basic
 import para.data_structure.MultiGrab
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateMultiGrab
 
@@ -29,4 +29,4 @@ example : (HeterogeneousTaped.toMultiGrab idChains).map (FreeTapedCategory.trans
 
 end ValidateMultiGrab
 
-end MaM
+end LeanNCD

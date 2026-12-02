@@ -26,7 +26,7 @@ whose elements are the tuples of indices. `Shape.flatten` reads it inside `FinCa
 numbering the tuples in mixed radix, and is full and faithful.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory
 
@@ -317,9 +317,9 @@ def mk {P Q : Shape A size} (f : P.El → Q.El) : FinReindexing A size :=
 
 end FinReindexing
 
-end MaM
+end LeanNCD
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory
 
@@ -358,4 +358,4 @@ theorem wellFormed_elementwise (o : O) (P : Shape A size) (inputWeave outputWeav
 
 end Broadcasted
 
-end MaM
+end LeanNCD

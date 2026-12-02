@@ -45,7 +45,7 @@ identity.
   `VariantTransferMove.twoChain_glueCongruent` of `para/algebra/TransferMoveOptic.lean`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant
 
@@ -486,4 +486,4 @@ end TwoChain
 
 end VariantTransferMove
 
-end MaM
+end LeanNCD

@@ -17,7 +17,7 @@ axiom checks confirm that no proof uses `sorryAx`.
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateSymmetricAction
 
@@ -66,24 +66,24 @@ example (a b c : ℕ) :
   rw [liftInj_thinning]
   rfl
 
-/-- info: 'MaM.symmetricReindexing' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+/-- info: 'LeanNCD.symmetricReindexing' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms symmetricReindexing
 
-/-- info: 'MaM.symmetricHasBijectionRearrangements' depends on axioms:
+/-- info: 'LeanNCD.symmetricHasBijectionRearrangements' depends on axioms:
 [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms symmetricHasBijectionRearrangements
 
-/-- info: 'MaM.injectiveReindexing' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+/-- info: 'LeanNCD.injectiveReindexing' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms injectiveReindexing
 
-/-- info: 'MaM.naturalDeletionHasInjectionRearrangements' depends on axioms:
+/-- info: 'LeanNCD.naturalDeletionHasInjectionRearrangements' depends on axioms:
 [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms naturalDeletionHasInjectionRearrangements
 
 end ValidateSymmetricAction
 
-end MaM
+end LeanNCD

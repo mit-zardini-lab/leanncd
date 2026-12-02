@@ -26,7 +26,7 @@ string diagrams that the cases need. The last one uses the symmetry of `C`, sinc
 `GBTriplet.whiskerLeft` carries the grab tape past the whiskering object with the braiding.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory BraidedCategory
 
@@ -344,4 +344,4 @@ theorem cutsTie : CutsTieConjecture C := by
 
 end Symmetric
 
-end MaM
+end LeanNCD

@@ -19,7 +19,7 @@ chain of the drop and on the grabbing chains may run on either side of the slot"
 kinds of transfer.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory FreeMultiGrabCategory
 
@@ -53,4 +53,4 @@ theorem FreeTapedCategory.TransferMoveCongruence.toMultiGrab {X Y : Heterogeneou
   MonoidalCongruence.map (fun hr => MonoidalCongruence.of hr.toMultiGrab)
     (FreeTapedCategory.TapedCongruence.iff_monoidalCongruence.1 hfg)
 
-end MaM
+end LeanNCD

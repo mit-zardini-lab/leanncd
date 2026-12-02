@@ -33,7 +33,7 @@ A `TapedExpr` carries no chain functors. A base step on any chain is labelled by
 holds by taking the same label on both chains.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace TapedExpr
 
@@ -310,4 +310,4 @@ theorem cut_moveBefore_ne_target {s t : Chain} (hst : s ≠ t) (x : UID) (m : M)
 
 end TapedExpr
 
-end MaM
+end LeanNCD

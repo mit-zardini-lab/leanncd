@@ -11,7 +11,7 @@ The checks apply `exists_hom_forall_steps_not_schedulable` of
 and restate the results of `para/processing/Schedule.lean` on the four-chain example.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory CovariantOrContravariant DiscreteChains
 
@@ -46,4 +46,4 @@ example : ¬ Schedulable FourChain.direction FourChain.transfers := FourChain.no
 #print axioms forall_hom_schedulable_iff
 #print axioms schedulable_of_covariant
 
-end MaM
+end LeanNCD

@@ -31,7 +31,7 @@ which is the identity only when the braiding is symmetric. For the same reason t
 preserves the braiding when the braiding is symmetric, `liftFunctor_preservesBraiding`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Functor.LaxMonoidal Functor.OplaxMonoidal
 
@@ -636,4 +636,4 @@ theorem chainProduct_map_onChainMapIso_chain : ∀ (i : I) (l : List I) (s : I) 
 
 end ChainProductTransfer
 
-end MaM
+end LeanNCD

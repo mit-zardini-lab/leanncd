@@ -11,7 +11,7 @@ Each `example` states a property of `para/algebra/TapedSymmetric.lean` or
 `para/algebra/TapedMarkov.lean`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory FreeTapedCategory
 
@@ -98,4 +98,4 @@ example (α : UID) :
     (everyChainOneWire ◁ Taped.transfer (C := Width) ⟨0⟩ Bool.false_ne_true oneWire)))
     (fun _ => false) ⟨0, by decide⟩ = false
 
-end MaM
+end LeanNCD

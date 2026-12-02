@@ -31,7 +31,7 @@ construction whose transfers have the type `onChain s P ⟶ onChain t Q`.
 whose transfers place the object of a reverse chain on the other side of the transfer.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -481,4 +481,4 @@ end FreeDirectedTapedCategory
 
 end Free
 
-end MaM
+end LeanNCD

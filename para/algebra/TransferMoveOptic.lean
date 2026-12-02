@@ -34,7 +34,7 @@ composition and the monoidal product.
   `transferMove_twoChain` of `para/processing/SavedValue.lean` is proved from it.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant MultidirectionalCategory
 
@@ -245,4 +245,4 @@ end Sound
 
 end MultidirectionalCategory
 
-end MaM
+end LeanNCD

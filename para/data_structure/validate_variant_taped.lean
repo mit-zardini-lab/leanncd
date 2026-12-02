@@ -12,7 +12,7 @@ These checks exercise `para/data_structure/VariantTaped.lean`, in the manner of 
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant
   MultidirectionalCategory
@@ -81,4 +81,4 @@ example :
 
 example : Taped Bool C ⥤ VariantTaped (VariantTapedData.taped Bool C) := Taped.toVariant Bool C
 
-end MaM
+end LeanNCD

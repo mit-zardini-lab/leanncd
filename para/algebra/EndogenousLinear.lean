@@ -38,7 +38,7 @@ the setting of `para/registries/ReverseDerivative.lean`.
 the diagram library's counterpart of the residual is `para/registries/derivative.py:Residual`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory
 
@@ -381,4 +381,4 @@ end Residual
 
 end Residual
 
-end MaM
+end LeanNCD

@@ -3,7 +3,7 @@ Written by Claude Opus 5.5, effort default, 2026-11-29.
 -/
 import para.algebra.UnifiedBroadcast
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory ComonObj
 
@@ -54,4 +54,4 @@ example (X : C) : R (CartesianMonoidalCategory.lift (𝟙 X) (𝟙 X)) = fibreSu
 
 end Backprop
 
-end MaM
+end LeanNCD

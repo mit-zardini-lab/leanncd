@@ -14,7 +14,7 @@ a `uid` with an integer `_id`, and `para/data_structure/Para.py`, where a `TapeS
 such a term.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- A name drawn from the paper's set `UID`. The integer is the diagram library's `uid._id`. -/
 structure UID where
@@ -36,4 +36,4 @@ def fresh (used : List UID) : UID :=
 
 end UID
 
-end MaM
+end LeanNCD

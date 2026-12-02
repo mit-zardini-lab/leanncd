@@ -20,7 +20,7 @@ sound on `r`.
 the project notes, Copying and Saving in the Taped Category.md` holds the ruling.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -219,4 +219,4 @@ theorem map {E : Type*} [Category E] [MonoidalCategory E] {H : 𝒞 ⥤ E} [H.Mo
 
 end MonoidalCongruence
 
-end MaM
+end LeanNCD

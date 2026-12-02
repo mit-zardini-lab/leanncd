@@ -21,7 +21,7 @@ the chainwise braiding at transfers. The free construction is not braided by the
 braiding, by `free_heterogeneous_not_braided` of that file.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -64,4 +64,4 @@ def Taped.toHeterogeneous (I : Type w) [DecidableEq I] (C : Type u) [Category.{v
     Taped I C ⥤ HeterogeneousTaped (fun _ : I => 𝟭 C) :=
   FreeTapedCategory.linkMap (fun _ _ _ _ h => h.2)
 
-end MaM
+end LeanNCD

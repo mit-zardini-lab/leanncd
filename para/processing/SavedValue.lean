@@ -50,7 +50,7 @@ the diagram library's counterpart is `para/registries/derivative.py:Residual`, w
 of each operator.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MultidirectionalCategory
 
@@ -506,4 +506,4 @@ theorem ofOutput_expression_ne_inputSaving (α α' : UID) :
 
 end Types
 
-end MaM
+end LeanNCD

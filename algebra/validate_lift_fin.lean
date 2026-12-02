@@ -15,7 +15,7 @@ with the swap, which is the equivariance of a broadcast.
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateLiftFin
 
@@ -63,4 +63,4 @@ example {C : Type*} [Category C] [CartesianMonoidalCategory C] (X : C) :
 
 end ValidateLiftFin
 
-end MaM
+end LeanNCD

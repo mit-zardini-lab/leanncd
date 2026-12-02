@@ -13,7 +13,7 @@ causal families, the composite of combs is the composite of causal families, the
 three-phase causal map over `Type`, a training step, is evaluated on numbers.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory CovariantOrContravariant
 
@@ -76,4 +76,4 @@ example : (CombFrom.ofCausal (trainingMap ≫ trainingMap).toCausal).ev
 
 end InType
 
-end MaM
+end LeanNCD

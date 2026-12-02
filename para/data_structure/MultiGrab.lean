@@ -38,7 +38,7 @@ equality $F_s(P) = F_t(Q)$ alone), and the embedding of its transfers needs the 
 The glue is in `para/algebra/MultiGrabGlue.lean`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -202,4 +202,4 @@ abbrev HeterogeneousTaped.toMultiGrab {D : Type u'} [Category.{v'} D] (F : ∀ i
     HeterogeneousTaped F ⥤ MultiGrabTaped F :=
   FreeMultiGrabCategory.embed
 
-end MaM
+end LeanNCD

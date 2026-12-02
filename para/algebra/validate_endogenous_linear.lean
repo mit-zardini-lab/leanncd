@@ -3,7 +3,7 @@ Written by Claude Opus 5.5, effort default, 2026-11-29.
 -/
 import para.algebra.EndogenousLinear
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory ReverseDerivative
 
@@ -27,4 +27,4 @@ example {X Y : C} (f : X ⟶ Y) :
 example {X Y : C} (f : X ⟶ Y) : LinearFibre.mk (E := X) Y ⟶ LinearFibre.mk X :=
   ⟨R f, endogenouslyLinear_R f⟩
 
-end MaM
+end LeanNCD

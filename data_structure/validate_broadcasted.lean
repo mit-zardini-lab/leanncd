@@ -13,7 +13,7 @@ the behaviour of the diagram library's `Weave` and `Broadcasted` in `data_struct
 
 set_option linter.hashCommand false
 
-namespace MaM
+namespace LeanNCD
 
 namespace ValidateBroadcasted
 
@@ -127,4 +127,4 @@ example : repeatAlongQueries.WellFormed where
 
 end ValidateBroadcasted
 
-end MaM
+end LeanNCD

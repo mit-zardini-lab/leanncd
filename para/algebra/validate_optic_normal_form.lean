@@ -13,7 +13,7 @@ the normal form computed from an expression, and the failure of glue to preserve
 composition.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MultidirectionalCategory
   FreeDirectedTapedCategory
@@ -113,4 +113,4 @@ example :
 
 end Types
 
-end MaM
+end LeanNCD

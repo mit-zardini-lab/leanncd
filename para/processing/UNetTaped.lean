@@ -55,7 +55,7 @@ for any list of transfers, so it carries no fact about the U-Net.
 the diagram library has no U-Net module.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MultidirectionalCategory
 
@@ -401,4 +401,4 @@ end UNet
 
 end Schedule
 
-end MaM
+end LeanNCD

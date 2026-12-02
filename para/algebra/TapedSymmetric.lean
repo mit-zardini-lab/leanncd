@@ -64,7 +64,7 @@ into `BraidedTaped` is faithful, and that faithfulness is not proved. That `lift
 `glueBraided` are braided monoidal functors is not stated.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -941,4 +941,4 @@ theorem free_taped_not_braided (α : UID) :
 
 end NotBraided
 
-end MaM
+end LeanNCD

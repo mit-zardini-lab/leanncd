@@ -15,7 +15,7 @@ compressed export form, and `TermDocument.ofJson_toJson` is its round trip. the 
 counterpart is `TermJSONConverter` in `data_transfer/term_json.py`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace Term
 
@@ -217,4 +217,4 @@ def ofResolved (t : Term) : TermDocument :=
 
 end TermDocument
 
-end MaM
+end LeanNCD

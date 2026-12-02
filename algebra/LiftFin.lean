@@ -47,7 +47,7 @@ The reindexings of this file agree with the rearrangements `rearrange` of
 `para/algebra/LiftRearrangement.lean`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -496,4 +496,4 @@ theorem injectiveReindexing_of_cartesian (C : Type u') [Category.{v'} C]
   · intro n X
     exact reindex_swapLastTwo n X
 
-end MaM
+end LeanNCD

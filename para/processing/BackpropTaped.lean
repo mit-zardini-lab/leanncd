@@ -43,7 +43,7 @@ the residual `X` to a tape and its backward pass grabs it, which are the two end
 transfer here.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MultidirectionalCategory
 
@@ -191,4 +191,4 @@ theorem glue_reverseDerivativeExpression (α : UID) {X Y : C} (f : X ⟶ Y) :
   rw [glue, toOptic_reverseDerivativeExpression]
   exact ev_backpropOptic f
 
-end MaM
+end LeanNCD

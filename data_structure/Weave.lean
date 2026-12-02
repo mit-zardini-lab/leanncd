@@ -14,7 +14,7 @@ Broadcasted Operations", and the listing `Weave` beside it). the diagram library
 `WeaveMode.TILED` at each position.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- One position of a weave: an axis of the target, or the diagram library's `WeaveMode.TILED`. -/
 inductive WeaveEntry (A : Type) where
@@ -283,4 +283,4 @@ end Lemmas
 
 end Weave
 
-end MaM
+end LeanNCD

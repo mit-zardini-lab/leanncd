@@ -12,7 +12,7 @@ import Lean.Data.Json
 `data_transfer/term_json.py`, and the diagram library reads the fields of an object in order.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open Lean (JsonNumber)
 open Std.Internal.Parsec Std.Internal.Parsec.String
@@ -221,4 +221,4 @@ end Printer
 
 end OrderedJson
 
-end MaM
+end LeanNCD

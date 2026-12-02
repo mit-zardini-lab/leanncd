@@ -15,7 +15,7 @@ structures of `C` in both directions, so that the braided level of the definitio
 `para/algebra/TapedSymmetric.lean` applies to every chain whatever its direction.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite
 
@@ -46,5 +46,5 @@ instance symmetricCategory [SymmetricCategory C] (d : CovariantOrContravariant) 
 
 end Directed
 
-end MaM
+end LeanNCD
 

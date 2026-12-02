@@ -17,7 +17,7 @@ backpropagation, broadcasting, and sparse axes.
 - `advanced_axis_dynamics/`: sparse axes and the universal unit.
 - `data_transfer/`: JSON encodings of terms.
 - `validations/` and the `validate_*.lean` files: checks of the definitions on examples.
-- `MaM.lean`: the root module, which imports everything.
+- `LeanNCD.lean`: the root module, which imports everything.
 
 Comments may mention a diagram library and project notes that are not included; they are
 not needed to build or check the proofs.

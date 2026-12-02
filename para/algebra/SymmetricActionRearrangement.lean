@@ -21,7 +21,7 @@ with braidings and recurses. A `RearrangementStructure` asks for no compatibilit
 monoidal product across arities, and this file proves none for the two structures.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -120,4 +120,4 @@ theorem naturalDeletionHasInjectionRearrangements :
   fun D _ _ _ del hdel => ⟨deletionInjectionRearrangement D del hdel,
     deletionInjectionRearrangement_delete D del hdel⟩
 
-end MaM
+end LeanNCD

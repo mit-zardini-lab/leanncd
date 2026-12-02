@@ -35,7 +35,7 @@ quotient of the free construction by the naturality of the chainwise braiding at
 over symmetric monoidal chains and target. Its case with identity functors is `TapedHTC`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -269,4 +269,4 @@ def Taped.transfer {I : Type w} [DecidableEq I] {C : Type u} [Category.{v} C]
   FreeTapedCategory.transfer (C := fun _ => C) α s t P P
     (show tapedLink I C s t P P from ⟨hst, rfl⟩)
 
-end MaM
+end LeanNCD

@@ -74,7 +74,7 @@ the diagram library's counterpart is `para/algebra/tie_tapes.py`, which glues a 
 the drop and the grab of each slot in a hypergraph. the diagram library has no combs.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory Opposite CovariantOrContravariant
 
@@ -152,7 +152,7 @@ which is the claim of the appendix of the paper that gluing is a
 functor when every chain is forward. -/
 def VariantTaped.glueHeterogeneous (i : I) (l : List I) (hnd : (i :: l).Nodup)
     (hall : ∀ s, s ∈ i :: l) : VariantTaped (VariantTapedData.heterogeneous (I := I) F) ⥤ T :=
-  VariantTaped.toHeterogeneous F ⋙ MaM.glueHeterogeneous F i l hnd hall
+  VariantTaped.toHeterogeneous F ⋙ LeanNCD.glueHeterogeneous F i l hnd hall
 
 instance (i : I) (l : List I) (hnd : (i :: l).Nodup) (hall : ∀ s, s ∈ i :: l) :
     (VariantTaped.glueHeterogeneous F i l hnd hall).Monoidal :=
@@ -167,7 +167,7 @@ instance (i : I) (l : List I) (hnd : (i :: l).Nodup) (hall : ∀ s, s ∈ i :: l
   letI : (VariantTaped.toHeterogeneous (I := I) F).Monoidal :=
     inferInstanceAs (VariantTaped.toMultidirectional _ ⋙
       MultidirectionalTaped.toHeterogeneous F).Monoidal
-  inferInstanceAs (VariantTaped.toHeterogeneous F ⋙ MaM.glueHeterogeneous F i l hnd hall).Monoidal
+  inferInstanceAs (VariantTaped.toHeterogeneous F ⋙ LeanNCD.glueHeterogeneous F i l hnd hall).Monoidal
 
 end Forward
 
@@ -954,4 +954,4 @@ theorem ThreePhase.time_reverse_lt_update (ts : List (StepTransfer ThreePhase)) 
 
 end PhaseSchedule
 
-end MaM
+end LeanNCD

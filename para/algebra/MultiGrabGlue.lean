@@ -60,7 +60,7 @@ these copies.
   carries the move of `TransferMove.lean` into `MultiGrabMove`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory ComonObj
 
@@ -597,4 +597,4 @@ end Heterogeneous
 
 end FreeMultiGrabCategory
 
-end MaM
+end LeanNCD

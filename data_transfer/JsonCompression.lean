@@ -13,7 +13,7 @@ record and referred to by its index. the diagram library's counterpart is
 `data_transfer/json_compression.py`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace JsonCompression
 
@@ -130,4 +130,4 @@ def compress (j : OrderedJson) : OrderedJson :=
 
 end JsonCompression
 
-end MaM
+end LeanNCD

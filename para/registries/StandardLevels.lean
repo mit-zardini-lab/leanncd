@@ -23,7 +23,7 @@ the diagram library's counterpart is the order of the chains in `para/registries
 the figures of `code/Heterogeneous.ipynb`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -140,4 +140,4 @@ abbrev deterministicInclusion : DeterministicSubcategory M ⥤ M :=
 
 end Deterministic
 
-end MaM
+end LeanNCD

@@ -62,7 +62,7 @@ the project notes, Copying and Saving in the Taped Category.md` holds the ruling
   expressions of the shape $(g \text{ on } s) \mathbin{;} \tau \mathbin{;} (k \text{ on } t)$.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -1308,4 +1308,4 @@ end Fragment
 
 end FreeTapedCategory
 
-end MaM
+end LeanNCD

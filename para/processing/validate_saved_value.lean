@@ -15,7 +15,7 @@ read the input. Each glue is computed on a sample input and equals the glue of t
 component, which saves the input.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory MultidirectionalCategory
   SavingComponent
@@ -135,4 +135,4 @@ example (α α' : UID) :
       (inputSaving (TypeCat.ofHom not) (fst Bool Bool ≫ TypeCat.ofHom not)).expression α' :=
   ofOutput_expression_ne_inputSaving α α'
 
-end MaM
+end LeanNCD

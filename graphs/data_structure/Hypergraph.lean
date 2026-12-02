@@ -27,7 +27,7 @@ acyclic: a preorder on the parts along which every shared node is produced befor
 consumed.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- A morphism of a hypergraph, the diagram library's `HypergraphRoot`. `label` is the morphism it wraps,
 `dom` the nodes it consumes and `cod` the nodes it produces. -/
@@ -304,4 +304,4 @@ theorem glue_can_create_cycle :
 
 end Hypergraph
 
-end MaM
+end LeanNCD

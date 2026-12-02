@@ -33,7 +33,7 @@ propositions `BraidingSymmetric` and `PreservesBraiding` that state the two hypo
 in `para/algebra/GlueCoherence.lean`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory
 
@@ -351,4 +351,4 @@ def glueTapedInnerBroadcastIso (n : Nat) (i : I) (l : List I) (hnd : (i :: l).No
 
 end GlueOfTapedBroadcast
 
-end MaM
+end LeanNCD

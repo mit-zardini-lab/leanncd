@@ -12,7 +12,7 @@ An axis is an indexing object of the stride category of *Weaves, Wires, and Morp
 its field `_size` is a `Numeric`, which is a literal integer or a free symbol.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- The size of an axis. the diagram library's `Numeric` (`data_structure/Numeric.py`) is a whole
 algebra of expressions. This type keeps its two leaves: `integer` is the diagram library's `Integer`
@@ -57,4 +57,4 @@ end Axis
 /-- A product of axes, the diagram library's `ProdObject[Axis]`. The empty list is the monoidal unit. -/
 abbrev AxisProduct := List Axis
 
-end MaM
+end LeanNCD

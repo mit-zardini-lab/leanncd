@@ -12,7 +12,7 @@ the diagram library class under their the diagram library names, so that a later
 mathematical definition. A field whose class is not read here is kept as a `Term`.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 namespace TermDecoders
 
@@ -77,7 +77,7 @@ inductive SeedKind where
   deriving DecidableEq, Repr
 
 /-- A grab or a drop of the diagram library's `para/data_structure/Para.py`, a `ParaMorphism` with the
-fields `tape` and `size`. MaM `alt/2GrabDropNamed.tex`, Definition "Grab/Drop Category",
+fields `tape` and `size`. The paper's Definition "Grab/Drop Category",
 defines the two. `typeName` names the subclass, such as `LoopGrab`, and `extraFields`
 holds the field `index` that `LoopGrab` and `LoopDrop` add. -/
 structure SeedRecord where
@@ -203,4 +203,4 @@ partial def nodesNamed (names : List String) : Term → List Term
 
 end TermDecoders
 
-end MaM
+end LeanNCD

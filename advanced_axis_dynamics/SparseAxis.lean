@@ -39,7 +39,7 @@ the diagram library calls each of the `k` positions a slot. This file calls them
 is a place on the tape.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 /-- The size of an axis. The concrete `Axis` of `data_structure/` is expected to provide
 one. -/
@@ -363,4 +363,4 @@ theorem scatter_perPosition_gather (op : Fin n → α → β) (s : Selection n k
 
 end Consumer
 
-end MaM
+end LeanNCD

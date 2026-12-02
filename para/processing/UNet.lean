@@ -44,7 +44,7 @@ which is the same last-in, first-out order. The vault note the project notes
 states what the construction leaves out.
 -/
 
-namespace MaM
+namespace LeanNCD
 
 open CategoryTheory MonoidalCategory BraidedCategory
 
@@ -276,4 +276,4 @@ lemma Levels.close_closedRep {A B : Optic C} (p : Levels A B) (b : B.fwd ⟶ B.r
 
 end UNet
 
-end MaM
+end LeanNCD
