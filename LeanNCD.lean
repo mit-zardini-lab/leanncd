@@ -28,6 +28,7 @@ import para.processing.UNet
 import para.processing.Schedule
 import para.processing.validate_backprop
 import advanced_axis_dynamics.UniversalUnit
+import advanced_axis_dynamics.AssociativeUnit
 import advanced_axis_dynamics.SparseAxis
 import advanced_axis_dynamics.validate_sparse_axis
 import graphs.data_structure.Hypergraph

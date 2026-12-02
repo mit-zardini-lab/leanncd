@@ -8,13 +8,13 @@ import Mathlib.Order.WithBot
 /-!
 # The universal unit
 
-the diagram library's vault note the project notes Universal Unit.md` reads the real datatype as
-a union: a position holds either a value or the universal unit `𝟙`, the value a position
-holds when it holds nothing. Two laws define the unit. A fold over an axis ignores the unit,
-and a pointwise operation preserves it. The universal unit, the sparse axis, the selection
-and the consumers of `advanced_axis_dynamics/` are models chosen after the diagram library's vault notes
-*The Universal Unit* and *Sparse Axes*, and the paper has no definition of any of them.
-Nothing in the diagram library's code represents the unit yet.
+The real datatype is read as a union: a position holds either a value or the universal
+unit `𝟙` (the paper's associative unit `𝕌`), the value a position holds when it holds
+nothing. Two laws define the unit. A fold over an axis ignores the unit, so that an
+associative operation sends it to its null result, `a([𝕌]) = a([])`, and a pointwise
+operation preserves it, `f(𝕌) = 𝕌`. The sparse axis, the selection and the consumers of
+`advanced_axis_dynamics/` are models built on these laws. `AssociativeUnit.lean` proves that
+the null result is each operation's own unit (`0` for a sum, `⊥` for a maximum), not `𝕌`.
 
 `WithUnit α` adjoins the unit to a carrier `α` as `Option α`, with `none` for the unit.
 `WithUnit.pointwise` extends a unary map so that it fixes the unit. `WithUnit.pointwise₂`
