@@ -14,7 +14,7 @@ backpropagation, broadcasting, and sparse axes.
 - `para/`: grab-drop and (heterogeneous, multidirectional) taped categories, cuts, glue,
   transfer moves, combs, optics and backpropagation.
 - `graphs/`: hypergraphs, partial graphs and their cuts.
-- `advanced_axis_dynamics/`: sparse axes and the universal unit.
+- `advanced_axis_dynamics/`: sparse axes, guarded axes and the universal unit.
 - `data_transfer/`: JSON encodings of terms.
 - `validations/` and the `validate_*.lean` files: checks of the definitions on examples.
 - `LeanNCD.lean`: the root module, which imports everything.

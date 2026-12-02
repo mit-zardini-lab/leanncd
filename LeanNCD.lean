@@ -109,3 +109,5 @@ import para.algebra.GBDropGraph
 import para.algebra.EndogenousLinear
 import para.algebra.UnifiedBroadcast
 import para.algebra.validate_unified_broadcast
+import advanced_axis_dynamics.GuardedAxis
+import advanced_axis_dynamics.validate_guarded_axis
